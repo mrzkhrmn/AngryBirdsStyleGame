@@ -52,5 +52,6 @@ $RECYCLE.BIN/
 *.msi
 *.msm
 *.msp
-config.bat
 node_modules
+.env
+.vscode/
